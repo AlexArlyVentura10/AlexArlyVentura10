@@ -34,7 +34,7 @@
 | Futuros Proyectos | Qué resuelve | Stack |
 | :--- | :--- | :--- |
 | **[rumbo-app](https://github.com/AlexArlyVentura10/Rumbo)** |Rumbo guarda tus tareas, notas y hábitos en el localStorage de tu navegador, así que no necesita cuenta ni servidor. Cada cambio se guarda al instante y la interfaz se redibuja con JavaScript puro. Los textos se escapan antes de mostrarse para evitar inyección de HTML, y con Exportar e Importar puedes llevar tus datos a otro dispositivo en un archivo JSON. | JS · HTML · CSS |
-| **[Nombre del proyecto](https://github.com/AlexArlyVentura10/repo)** | Una línea explicando el problema real y cómo lo resuelve. | Python · FastAPI |
+| **[NEBULA-STRIKE](https://github.com/AlexArlyVentura10/NEBULA-STRIKE/tree/main)** | Mueve tu nave con las flechas, dispara con ESPACIO, destruye enemigos, esquiva ataques y consigue la mayor puntuación. ¡Defiende la galaxia!. | HTML · JS · CSS |
 | **[Nombre del proyecto](https://github.com/AlexArlyVentura10/repo)** | Una línea explicando el problema real y cómo lo resuelve. | TypeScript · Node |
 
 ---
