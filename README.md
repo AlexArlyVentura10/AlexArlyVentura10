@@ -33,7 +33,7 @@
 
 | Futuros Proyectos | Qué resuelve | Stack |
 | :--- | :--- | :--- |
-| **[Nombre del proyecto](https://github.com/AlexArlyVentura10/Rumbo)** | Una línea explicando el problema real y cómo lo resuelve. | Java · Spring Boot · PostgreSQL |
+| **[rumbo-app](https://github.com/AlexArlyVentura10/Rumbo)** | Gestor de tareas, notas y hábitos en JavaScript puro: guarda todo en el localStorage de tu navegador, sin cuenta ni servidor, y permite exportar e importar tus datos en JSON.. | Java · Spring Boot · PostgreSQL |
 | **[Nombre del proyecto](https://github.com/AlexArlyVentura10/repo)** | Una línea explicando el problema real y cómo lo resuelve. | Python · FastAPI |
 | **[Nombre del proyecto](https://github.com/AlexArlyVentura10/repo)** | Una línea explicando el problema real y cómo lo resuelve. | TypeScript · Node |
 
